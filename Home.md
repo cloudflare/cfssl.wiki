@@ -1,1 +1,1 @@
-* [[Creating a CSR|newcsr]]
+* [[Creating a new CSR]]
