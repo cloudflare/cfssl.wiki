@@ -2,6 +2,7 @@ People have been requesting the ability for CFSSL to be able to create a CSR fil
 
 This feature would be analogous to the OCSP signer, taking as input the parameters to fill the "to-be-signed" certificate revocation list and outputing a CRL signed by the signer's private key.
 
+```
 Here are the structures from https://golang.org/pkg/crypto/x509/pkix:
 type RevokedCertificate struct {
         SerialNumber   *big.Int
@@ -19,6 +20,7 @@ type TBSCertificateList struct {
         RevokedCertificates []RevokedCertificate `asn1:"optional"`
         Extensions          []Extension          `asn1:"tag:0,optional,explicit"`
 }
+```
 
 This feature should have support for:
 - CLI and API
