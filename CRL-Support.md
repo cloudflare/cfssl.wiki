@@ -1,4 +1,4 @@
-People have been requesting the ability for CFSSL to be able to create a CSR file given a set of IDs (https://github.com/cloudflare/cfssl/issues/43).
+People have been requesting the ability for CFSSL to be able to create a CRL file given a set of IDs (https://github.com/cloudflare/cfssl/issues/43).
 
 This feature would be analogous to the OCSP signer, taking as input the parameters to fill the "to-be-signed" certificate revocation list and outputing a CRL signed by the signer's private key.
 
