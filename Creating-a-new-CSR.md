@@ -90,7 +90,7 @@ which are valid for only three months; this is just long enough for
 them to serve as a temporary measure.
 
 CFSSL's self-signer takes the same certificate request JSON as before;
-using the example JSON baove, saved in `csr.json`, issue the command:
+using the example JSON above, saved in `csr.json`, issue the command:
 
 ```
 cfssl selfsign www.example.net | cfssljson -bare selfsigned
