@@ -93,7 +93,7 @@ CFSSL's self-signer takes the same certificate request JSON as before;
 using the example JSON above, saved in `csr.json`, issue the command:
 
 ```
-cfssl selfsign www.example.net | cfssljson -bare selfsigned
+cfssl selfsign www.example.net csr.json | cfssljson -bare selfsigned
 ```
 
 This creates three files: "certificate.pem", which is the self-signed
