@@ -96,8 +96,8 @@ using the example JSON above, saved in `csr.json`, issue the command:
 cfssl selfsign www.example.net csr.json | cfssljson -bare selfsigned
 ```
 
-This creates three files: "certificate.pem", which is the self-signed
-certificate; "certificate-key.pem", which is the private key; and
-"certificate.csr", which is a certificate request. Once a acceptable
+This creates three files: "selfsigned.pem", which is the self-signed
+certificate; "selfsigned.pem", which is the private key; and
+"selfsigned.csr", which is a certificate request. Once an acceptable
 CA is found, the CSR can be used to obtain a certificate signed by
 that CA.
