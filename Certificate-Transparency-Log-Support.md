@@ -1,4 +1,4 @@
-A request to log certificates to a certificate transparency server was recently raised as an issue (https://github.com/cloudflare/cfssl/issues/318).
+A request to log certificates to a certificate transparency server was recently raised as an issue (https://github.com/cloudflare/cfssl/issues/318) (which has since been closed, as the feature was added).
 
 Here are the current requirements:
 - Add the ability to log issued certificates to a set of CT logs 
